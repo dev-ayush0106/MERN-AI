@@ -1,0 +1,4 @@
+#signin
+#register
+#logout
+#admin
